@@ -12,12 +12,8 @@ For a quick local preview, run `python -m http.server 8000 --directory public` a
 
 ## Publish
 
-The Cloudflare Pages project is `garmin-dex-moe`. It uses Direct Upload. A GitHub commit alone does not publish changes.
+Push or merge your changes into `main`. Cloudflare Pages automatically deploys the `public` directory from [this repository](https://github.com/dexhunter/garmin.dex.moe) to [garmin-dex-moe-git.pages.dev](https://garmin-dex-moe-git.pages.dev/british-horizon). The project is named `garmin-dex-moe-git` and uses no build command or framework.
 
-Upload the **contents of public** as a ZIP in the Pages dashboard, or use an authenticated Wrangler installation from the repository root.
+Check the commit status on GitHub or open **Workers & Pages → garmin-dex-moe-git → Deployments** in Cloudflare. Confirm the production commit matches your change, then check the links above. To undo a change, revert its commit on `main`.
 
-```sh
-npx wrangler pages deploy public --project-name garmin-dex-moe
-```
-
-After deploying, check the live links above. Keep weather keys, credentials and private watch builds out of this public repository.
+Keep weather keys, credentials, reports and private watch builds out of this public repository.
